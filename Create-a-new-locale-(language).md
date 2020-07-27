@@ -48,6 +48,6 @@ Set the sharing to "Anyone with the link can edit".
 $ i18n-migration push -f jp
 ```
 
-This will push your changes up to either CrowdTranslate or Google Spreadsheets so others can see it.
+This will push your changes up to either CrowdTranslate or Google Spreadsheets so others can see it. (The `-f` means it won't try to pull first)
 
 You're done!
