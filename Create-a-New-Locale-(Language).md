@@ -45,7 +45,7 @@ Set the sharing to "Anyone with the link can edit".
 ## 4. Push the new locale
 
 ```bash
-$ i18n-migration push -f jp
+$ dotenv -f ".env" i18n-migrate push -f jp
 ```
 
 (the `-f` means it won't try to pull first)
