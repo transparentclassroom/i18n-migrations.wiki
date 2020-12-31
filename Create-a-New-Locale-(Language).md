@@ -55,5 +55,5 @@ This will push your changes up to either CrowdTranslate or Google Spreadsheets s
 After this is done, you will likely need to manually mark all the new terms as 'autotranslated' and 'needs review'. (This is a quirk with how Crowd Translate interprets brand-new locales). You can access the app's rails console and bulk-update all the new keys that way. e.g.:
 
 ```
-Term.where(locale: Locale.find_by(name: "Polish")).update_all(needs_review: true, autotranslated: true)
+Term.where(locale: Locale.find_by(name: "Japanese")).update_all(needs_review: true, autotranslated: true)
 ```
