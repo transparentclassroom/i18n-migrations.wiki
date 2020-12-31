@@ -51,3 +51,5 @@ $ dotenv -f ".env" i18n-migrate push -f jp
 (the `-f` means it won't try to pull first)
 
 This will push your changes up to either CrowdTranslate or Google Spreadsheets so others can see it. 
+
+After this is done, you will likely need to manually mark all the new terms as 'autotranslated' and 'needs review'. (This is a quirk with how Crowd Translate interprets brand-new locales). You can access the app's rails console and bulk-update all the new keys that way.
