@@ -29,7 +29,7 @@ class AddReorderDialog202007270935 < I18n::Migrations::Migration
     # this needs to be shared between pages
     mv('other_page.save', 'actions.save')
     
-    # updating text for no_companies message
+    # updating text for no_companies message - key, new value, old value
     update('companies.no_companies', 'There are no companies yet', 'No companies')
   end
 end
